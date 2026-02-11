@@ -1,1 +1,2 @@
-print('Hello, Waymik!')
+for _ in range(3):
+    print('Hello, Waymik!')
